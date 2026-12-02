@@ -45,11 +45,11 @@ public:
            
             sort(v.begin(),v.end());
             sort(s.begin(),s.end());
-            cout<<s;
+            //cout<<s;
 
             for(int i=0;i<v.size();i++)
             {
-                cout<<v[i]<<" "<<s[i]<<" ";
+                //cout<<v[i]<<" "<<s[i]<<" ";
                 ans[v[i]] = s[i];
             }
             cout<<endl;
