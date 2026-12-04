@@ -1,22 +1,29 @@
 class Solution {
 public:
-    int mcm(int i,int j,vector<int>&nums,vector<vector<int>>&dp)
+    int n;
+    vector<vector<int>>dp;
+    int solve(int st,int end,vector<int>&nums)
     {
-        int maxi=-1e9;
-        if(i>j) return 0;
-        if(dp[i][j]!=-1) return dp[i][j];
-        for(int k=i;k<=j;k++)
+        if(st>end) return 0;
+        int ans = 0;
+        if(dp[st][end]!=-1) return dp[st][end];
+        for(int k=st;k<=end;k++)
         {
-            int coins=nums[i-1]*nums[k]*nums[j+1] + mcm(i,k-1,nums,dp)+mcm(k+1,j,nums,dp);
-            maxi=max(maxi,coins);
+            int cost  = nums[st-1] * nums[k] * nums[end+1] + solve(st,k-1,nums) + solve(k+1,end,nums); // [1,3,2,5,1]  last two one are added on first call one element taken and 
+            ans = max(ans,cost);
         }
-        return dp[i][j]=maxi;
+        return dp[st][end] = ans;
     }
     int maxCoins(vector<int>& nums) {
-      nums.insert(nums.begin()+0,1);
-        nums.push_back(1);
-        int n=nums.size();
-        vector<vector<int>>dp(n,vector<int>(n,-1));
-        return mcm(1,n-2,nums,dp);
+        n = nums.size();
+        vector<int>vec;
+        vec.push_back(1);
+        dp.assign(n+2,vector<int>(n+2,-1));
+        for(auto i : nums)
+        {
+            vec.push_back(i);
+        }
+        vec.push_back(1);
+        return solve(1,n,vec);
     }
 };
