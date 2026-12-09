@@ -22,8 +22,8 @@ public:
                 //cout<<sub[ind]<<" "<<s[j]<<endl;
                 if(sub[ind]!=s[j] && mp.find(sub[ind])!=mp.end())
                 {
-                   if(mp.find(sub[ind]) == mp.end() ||
-                    mp[sub[ind]].find(s[j]) == mp[sub[ind]].end())
+                    auto &st = mp[sub[ind]];
+                    if(st.find(s[j])==st.end())
                     {
                         flag = false;
                         break;
