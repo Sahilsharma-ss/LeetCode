@@ -273,6 +273,7 @@ leetCode solutions.
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Sahilsharma-ss/LeetCode/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/Sahilsharma-ss/LeetCode/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sahilsharma-ss/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/Sahilsharma-ss/LeetCode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -677,6 +678,7 @@ leetCode solutions.
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Sahilsharma-ss/LeetCode/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Sahilsharma-ss/LeetCode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sahilsharma-ss/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/Sahilsharma-ss/LeetCode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
