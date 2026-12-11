@@ -209,6 +209,7 @@ leetCode solutions.
 | [0032-longest-valid-parentheses](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0049-group-anagrams](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0049-group-anagrams/) | Medium |
 | [0076-minimum-window-substring](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0076-minimum-window-substring/) | Hard |
+| [0087-scramble-string](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0087-scramble-string/) | Hard |
 | [0127-word-ladder](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0127-word-ladder/) | Hard |
 | [0139-word-break](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0139-word-break/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0208-implement-trie-prefix-tree/) | Medium |
@@ -359,6 +360,7 @@ leetCode solutions.
 | [0032-longest-valid-parentheses](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0053-maximum-subarray](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0053-maximum-subarray/) | Medium |
 | [0070-climbing-stairs](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0070-climbing-stairs/) | Easy |
+| [0087-scramble-string](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0087-scramble-string/) | Hard |
 | [0139-word-break](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0139-word-break/) | Medium |
 | [0198-house-robber](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0198-house-robber/) | Medium |
 | [0312-burst-balloons](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0312-burst-balloons/) | Hard |
