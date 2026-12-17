@@ -2,7 +2,7 @@ typedef long long ll;
 
 class Solution {
 public:
-    int scan(vector<ll>& a) {
+    int scan(vector<int>& a) {
         int n = a.size();
         int maxi = 0;
         int ind = 1;
@@ -32,10 +32,10 @@ public:
     }
 
     int longestArithmetic(vector<int>& nums) {
-        vector<ll> a(nums.begin(), nums.end());
-        int ans = scan(a);
-        reverse(a.begin(), a.end());
-        ans = max(ans, scan(a));
+       
+        int ans = scan(nums);
+        reverse(nums.begin(), nums.end());
+        ans = max(ans, scan(nums));
         return ans;
     }
 };
