@@ -1,3 +1,4 @@
+#pragma gcc target("popcnt");
 class Solution {
 public:
     int totalHammingDistance(vector<int>& nums) {
