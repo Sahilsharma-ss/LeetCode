@@ -640,6 +640,7 @@ leetCode solutions.
 | [0137-single-number-ii](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0137-single-number-ii/) | Medium |
 | [0260-single-number-iii](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0260-single-number-iii/) | Medium |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
+| [0461-hamming-distance](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0461-hamming-distance/) | Easy |
 | [0526-beautiful-arrangement](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0526-beautiful-arrangement/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0698-partition-to-k-equal-sum-subsets/) | Medium |
