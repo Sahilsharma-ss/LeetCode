@@ -151,6 +151,7 @@ leetCode solutions.
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Sahilsharma-ss/LeetCode/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/Sahilsharma-ss/LeetCode/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Sahilsharma-ss/LeetCode/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Sahilsharma-ss/LeetCode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -637,6 +638,7 @@ leetCode solutions.
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Sahilsharma-ss/LeetCode/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/Sahilsharma-ss/LeetCode/tree/main/3739-count-subarrays-with-majority-element-ii/) | Hard |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Sahilsharma-ss/LeetCode/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Sahilsharma-ss/LeetCode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
