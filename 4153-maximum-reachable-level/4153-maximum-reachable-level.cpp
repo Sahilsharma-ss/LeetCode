@@ -11,7 +11,7 @@ public:
             {
                 t-=slowRate;
             }
-            cout<<t<<endl;
+            //cout<<t<<endl;
             if(t<0) return x;
             x++;
             if(x>100) return 100;
