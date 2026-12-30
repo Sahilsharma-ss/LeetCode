@@ -52,6 +52,7 @@ leetCode solutions.
 | [0875-koko-eating-bananas](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0877-stone-game](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0877-stone-game/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0881-boats-to-save-people/) | Medium |
+| [0974-subarray-sums-divisible-by-k](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0994-rotting-oranges](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0994-rotting-oranges/) | Medium |
 | [1000-minimum-cost-to-merge-stones](https://github.com/Sahilsharma-ss/LeetCode/tree/main/1000-minimum-cost-to-merge-stones/) | Hard |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Sahilsharma-ss/LeetCode/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
@@ -531,6 +532,7 @@ leetCode solutions.
 | [0721-accounts-merge](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0721-accounts-merge/) | Medium |
 | [0839-similar-string-groups](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0839-similar-string-groups/) | Hard |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
+| [0974-subarray-sums-divisible-by-k](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/Sahilsharma-ss/LeetCode/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1189-maximum-number-of-balloons](https://github.com/Sahilsharma-ss/LeetCode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Sahilsharma-ss/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -624,6 +626,7 @@ leetCode solutions.
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0974-subarray-sums-divisible-by-k](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1000-minimum-cost-to-merge-stones](https://github.com/Sahilsharma-ss/LeetCode/tree/main/1000-minimum-cost-to-merge-stones/) | Hard |
 | [1140-stone-game-ii](https://github.com/Sahilsharma-ss/LeetCode/tree/main/1140-stone-game-ii/) | Medium |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Sahilsharma-ss/LeetCode/tree/main/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
