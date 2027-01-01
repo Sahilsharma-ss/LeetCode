@@ -681,6 +681,7 @@ leetCode solutions.
 | [0033-search-in-rotated-sorted-array](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
+| [0278-first-bad-version](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0278-first-bad-version/) | Easy |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0493-reverse-pairs](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0493-reverse-pairs/) | Hard |
 | [0875-koko-eating-bananas](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0875-koko-eating-bananas/) | Medium |
@@ -1147,4 +1148,8 @@ leetCode solutions.
 | ------- | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0493-reverse-pairs](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0493-reverse-pairs/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Sahilsharma-ss/LeetCode/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
